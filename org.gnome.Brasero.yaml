@@ -51,8 +51,8 @@ modules:
       - --disable-cpp-progs
     sources:
       - type: archive
-        url: https://github.com/libcdio/libcdio/releases/download/2.3.0/libcdio-2.3.0.tar.bz2
-        sha512: 42e1659df57b558f5bfc81badf137682793070d1301fdf4926d221eca1fffc8d1b912d23ebe0a2e84a9bbd832f257033ef854b5349cf80fc8184bce759800d6c
+        url: https://github.com/libcdio/libcdio/releases/download/2.4.0/libcdio-2.4.0.tar.bz2
+        sha512: fd7d397298ab8a8c8e8d2aab5e63d2a7da5b6bb39ab1a6176afe994f56967a0e0bd80b1ad3c8479063a6f49fc706269a76f14cee52e42b1ae5570764b4c7a148
         x-checker-data:
           type: anitya
           project-id: 1573
@@ -153,8 +153,8 @@ modules:
       cflags: -std=gnu17
     sources:
       - type: archive
-        url: https://github.com/cdrdao/cdrdao/releases/download/rel_1_2_6/cdrdao-1.2.6.tar.bz2
-        sha512: 6f2f1ae4ed74c7b725777de0fb0895eb78639527647ec3dcb3d148e2b7f7ef3354e9cdb71eab8de97a8f815435ce8945bae85ac5a70e6a63493c792f3cf71988
+        url: https://github.com/cdrdao/cdrdao/releases/download/rel_1_3_0/cdrdao-1.3.0.tar.bz2
+        sha512: 274321e05e9cbd90a59024d02db6b9dfbfcac1617e560eb6f8c8a7ab46b34f1b8ff1ab7c00734a4fb13f525733e15ab9ced7b6a4ed4374e290f08d3a54b7b1cb
         x-checker-data:
           type: json
           url: https://api.github.com/repos/cdrdao/cdrdao/releases/latest
